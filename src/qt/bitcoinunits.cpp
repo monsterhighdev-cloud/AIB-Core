@@ -51,9 +51,9 @@ QString BitcoinUnits::description(int unit)
 {
     switch(unit)
     {
-    case BTC: return QString("Aibs");
-    case mBTC: return QString("Milli-Aibs (1 / 1" THIN_SP_UTF8 "000)");
-    case uBTC: return QString("Micro-Aibs (1 / 1" THIN_SP_UTF8 "000" THIN_SP_UTF8 "000)");
+    case BTC: return QString("AIBs");
+    case mBTC: return QString("Milli-AIBs (1 / 1" THIN_SP_UTF8 "000)");
+    case uBTC: return QString("Micro-AIBs (1 / 1" THIN_SP_UTF8 "000" THIN_SP_UTF8 "000)");
     default: return QString("???");
     }
 }

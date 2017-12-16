@@ -754,7 +754,7 @@ void SendCoinsDialog::coinControlChangeEdited(const QString& text)
         }
         else if (!addr.IsValid()) // Invalid address
         {
-            ui->labelCoinControlChangeLabel->setText(tr("Warning: Invalid Aib address"));
+            ui->labelCoinControlChangeLabel->setText(tr("Warning: Invalid AIB address"));
         }
         else // Valid address
         {
