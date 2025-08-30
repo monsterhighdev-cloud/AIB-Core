@@ -22,7 +22,7 @@ For more information, as well as an immediately useable, binary version of
 the AIB Core software, see [https://www.aib.one](https://www.aib.one).
 
 License
--------
+---------------------
 
 AIB Core is released under the terms of the MIT license. See [COPYING](COPYING) for more
 information or see https://opensource.org/licenses/MIT.
@@ -48,7 +48,7 @@ Testing
 Testing and code review is the bottleneck for development; we get more pull
 requests than we can review and test on short notice. Please be patient and help out by testing
 other people's pull requests, and remember this is a security-critical project where any mistake might cost people
-lots of money.
+lots of money.This is very important way to increase pull request.
 
 ### Automated Testing
 
